@@ -1,0 +1,11 @@
+name = "businesscard-api"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+SUPABASE_URL = "https://gpqbdbsehgrkkftrqjvd.supabase.co"
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+
+# Cloudflare Worker Secrets (Set via `wrangler secret put <KEY>`):
+# - GEMINI_API_KEY
+# - SUPABASE_ANON_KEY
